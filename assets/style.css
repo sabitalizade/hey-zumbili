@@ -1,0 +1,19 @@
+@font-face{font-family:Lilita;src:url(LilitaOne-Regular.ttf);font-display:swap}
+:root{--ink:#2b1266;--sky:#cdf3f3;--teal:#04bcae;--grass:#62cf3f;--yellow:#ffd21f;--pink:#d92c6b}
+*{box-sizing:border-box}
+body{margin:0;font:18px/1.6 ui-rounded,"SF Pro Rounded","Nunito","Segoe UI",system-ui,sans-serif;color:var(--ink);background:#fff}
+a{color:#5a1fb8;text-underline-offset:3px}a:focus-visible{outline:4px solid var(--yellow);outline-offset:3px;border-radius:8px}
+h1,h2,h3{font-family:Lilita,ui-rounded,sans-serif;font-weight:400;line-height:1.1;text-wrap:balance}
+.hero{background:linear-gradient(#22bfe0,var(--sky));padding:40px 20px 90px;text-align:center;border-bottom:0;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;left:-10%;right:-10%;bottom:-70px;height:130px;background:var(--grass);border-radius:50% 50% 0 0}
+.hero img{width:min(300px,70vw);height:auto;border-radius:36px;display:block;margin:0 auto 24px}
+.hero h1{font-size:clamp(2.2rem,8vw,3.6rem);margin:0 0 10px}.hero p{max-width:34rem;margin:0 auto;font-size:1.15rem}
+.watch{background:var(--grass);padding:28px 20px 64px}.watch h2{text-align:center;font-size:2rem;margin:0 0 24px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),300px));gap:28px;justify-content:center}
+.cards a{display:block;background:#fff;border-radius:28px;overflow:hidden;text-decoration:none;color:var(--ink);transition:transform .2s}
+.cards a:hover{transform:translateY(-6px)}.cards img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 45%;display:block}
+.cards span{display:block;padding:16px 20px 20px}.cards strong{display:block;font:400 1.35rem/1.2 Lilita,sans-serif}
+main.text,.about{max-width:42rem;margin:0 auto;padding:44px 20px}.text h1{font-size:2.4rem;margin:.2em 0}.text h2,.about h2{font-size:1.5rem;margin:1.8em 0 .4em}.about h2:first-child{margin-top:0}
+.top{background:var(--sky);padding:14px 20px}.top a{font:1.3rem Lilita,sans-serif;color:var(--ink);text-decoration:none}
+footer{background:var(--ink);color:#fff;padding:28px 20px;text-align:center}footer a{color:#fff;margin:0 10px;display:inline-block;padding:6px 0}
+@media(prefers-reduced-motion:reduce){.cards a{transition:none}}
